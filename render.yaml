@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: rosterly
+    runtime: docker
+    plan: free
+    autoDeploy: true
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_PATH
+        value: /app/data/roster.db

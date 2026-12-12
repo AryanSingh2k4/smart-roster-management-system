@@ -1,0 +1,17 @@
+node_modules
+.next
+out
+build
+.DS_Store
+*.pem
+npm-debug.log*
+.env
+.env*.local
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+coverage
+tsconfig.tsbuildinfo
+next-env.d.ts
+AI_Internship Assessment.pdf
